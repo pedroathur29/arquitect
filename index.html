@@ -12,7 +12,10 @@
 <meta name="theme-color" content="#1e1d1b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e1d1b'/%3E%3Cpath d='M9 23V9h14v14' fill='none' stroke='%23e3e4df' stroke-width='2.5'/%3E%3Cpath d='M6 24h20' stroke='%23e6ac5c' stroke-width='2.5'/%3E%3C/svg%3E">
 <style>
 /* ===== identity =====
    grafite  structure: the frame, navigation, dark rooms
@@ -449,6 +452,7 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
   .js .rv.pre{clip-path:inset(0)}.js .rv.pre img{transform:none}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
+.cap a,.cred a{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -471,7 +475,7 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
 <main>
 <section class="hero" id="topo" aria-label="Projeto em destaque">
   <div class="hstage">
-    <img src="img/talude-4-1024.avif" srcset="img/talude-4-640.avif 640w, img/talude-4-1024.avif 1024w, img/talude-4-1600.avif 1600w" sizes="(max-width:900px) 180vw, 100vw" alt="Casa Talude: casas entre a restinga e o céu nublado (foto de referência)" fetchpriority="high" decoding="async">
+    <img src="img/talude-4-1024.avif" srcset="img/talude-4-640.avif 640w, img/talude-4-800.avif 800w, img/talude-4-1024.avif 1024w, img/talude-4-1280.avif 1280w, img/talude-4-1600.avif 1600w" sizes="(max-width:900px) 155vw, 100vw" alt="Casa Talude: casas entre a restinga e o céu nublado (foto de referência)" fetchpriority="high" decoding="async">
     <div class="porta" aria-hidden="true"><span class="disp">Talude</span></div>
     <p class="hw disp" id="hw" aria-hidden="true">Talude</p>
   </div>
@@ -484,7 +488,7 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
 <section class="cal" id="estudio">
   <div class="est">
     <figure>
-      <div class="ph rv"><img src="img/norte-2-1024.avif" srcset="img/norte-2-640.avif 640w, img/norte-2-1024.avif 1024w, img/norte-2-1600.avif 1600w" sizes="(max-width:900px) 150vw, 70vw" alt="Estúdio Luz Norte: poltrona junto à janela (foto de referência)" loading="lazy" decoding="async"></div>
+      <div class="ph rv"><img src="img/norte-2-1024.avif" srcset="img/norte-2-640.avif 640w, img/norte-2-800.avif 800w, img/norte-2-1024.avif 1024w, img/norte-2-1280.avif 1280w, img/norte-2-1600.avif 1600w" sizes="(max-width:900px) 150vw, 90vw" alt="Estúdio Luz Norte: poltrona junto à janela (foto de referência)" loading="lazy" decoding="async"></div>
       <figcaption class="cap">Estúdio Luz Norte, projeto conceitual. <a href="https://unsplash.com/photos/Kh4tedFdHz4" target="_blank" rel="noopener">Foto de referência no Unsplash</a></figcaption>
     </figure>
     <div class="tx">
@@ -498,7 +502,7 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
   </div>
   <div class="team" id="equipe">
     <div class="band">
-      <img src="img/cota-4-1024.avif" srcset="img/cota-4-640.avif 640w, img/cota-4-1024.avif 1024w, img/cota-4-1600.avif 1600w" sizes="(max-width:900px) 210vw, 100vw" alt="Sala de reunião voltada para a rua (foto de referência)" loading="lazy" decoding="async">
+      <img src="img/cota-4-1024.avif" srcset="img/cota-4-640.avif 640w, img/cota-4-800.avif 800w, img/cota-4-1024.avif 1024w, img/cota-4-1280.avif 1280w, img/cota-4-1600.avif 1600w" sizes="(max-width:900px) 190vw, 100vw" alt="Sala de reunião voltada para a rua (foto de referência)" loading="lazy" decoding="async">
       <p class="cap">Foto de referência no <a href="https://unsplash.com/photos/ov_ctAopIoI" target="_blank" rel="noopener">Unsplash</a></p>
       <h2 class="h2">Quem desenha o projeto acompanha a obra.</h2>
     </div>
@@ -590,20 +594,20 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
 </section>
 
 <section class="fil" id="filosofia" aria-labelledby="filh">
-  <div class="ph rv"><img src="img/brisa-3-1024.avif" srcset="img/brisa-3-640.avif 640w, img/brisa-3-1024.avif 1024w, img/brisa-3-1600.avif 1600w" sizes="(max-width:900px) 260vw, 130vw" alt="Pavilhão Brisa: claraboias da galeria principal (foto de referência)" loading="lazy" decoding="async"></div>
+  <div class="ph rv"><img src="img/brisa-3-1024.avif" srcset="img/brisa-3-640.avif 640w, img/brisa-3-800.avif 800w, img/brisa-3-1024.avif 1024w, img/brisa-3-1280.avif 1280w, img/brisa-3-1600.avif 1600w" sizes="(max-width:900px) 260vw, 130vw" alt="Pavilhão Brisa: claraboias da galeria principal (foto de referência)" loading="lazy" decoding="async"></div>
   <p class="cap">Pavilhão Brisa, claraboias da galeria principal.<br><a href="https://unsplash.com/photos/Z6NZgwnhEG8" target="_blank" rel="noopener">Foto de referência no Unsplash</a></p>
   <h2 id="filh">A soleira é o lugar entre o dentro e o fora. <span>É ali, entre a rua e a casa, entre a parede e a luz, que a arquitetura começa.</span></h2>
   <ul class="pr">
-    <li><img src="img/norte-1-1024.avif" srcset="img/norte-1-640.avif 640w, img/norte-1-1024.avif 1024w, img/norte-1-1600.avif 1600w" sizes="(max-width:900px) 100vw, 45vw" alt="Estar com vista para o jardim (foto de referência)" loading="lazy" decoding="async"><h3>Primeiro a luz, depois a forma.</h3><p>Todo projeto começa por um estudo de insolação. Janelas, beirais e aberturas são posicionados antes de qualquer decisão estética.</p></li>
-    <li><img src="img/brisa-2-1024.avif" srcset="img/brisa-2-640.avif 640w, img/brisa-2-1024.avif 1024w, img/brisa-2-1600.avif 1600w" sizes="(max-width:900px) 100vw, 45vw" alt="Concreto curvo com textura de tábuas (foto de referência)" loading="lazy" decoding="async"><h3>Poucos materiais, usados como são.</h3><p>Concreto, madeira, pedra e cal, sem revestimentos que imitem outra coisa. Preferimos poucos materiais bem resolvidos a muitos acabamentos sobrepostos.</p></li>
-    <li><img src="img/aresta-1-1024.avif" srcset="img/aresta-1-640.avif 640w, img/aresta-1-1024.avif 1024w, img/aresta-1-1600.avif 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="Volume de concreto entre as árvores (foto de referência)" loading="lazy" decoding="async"><h3>Espaços que melhoram com o tempo.</h3><p>Detalhes que aceitam manutenção, plantas que crescem, superfícies que ganham pátina.</p></li>
+    <li><img src="img/norte-1-1024.avif" srcset="img/norte-1-640.avif 640w, img/norte-1-800.avif 800w, img/norte-1-1024.avif 1024w, img/norte-1-1280.avif 1280w, img/norte-1-1600.avif 1600w" sizes="(max-width:900px) 170vw, 70vw" alt="Estar com vista para o jardim (foto de referência)" loading="lazy" decoding="async"><h3>Primeiro a luz, depois a forma.</h3><p>Todo projeto começa por um estudo de insolação. Janelas, beirais e aberturas são posicionados antes de qualquer decisão estética.</p></li>
+    <li><img src="img/brisa-2-1024.avif" srcset="img/brisa-2-640.avif 640w, img/brisa-2-800.avif 800w, img/brisa-2-1024.avif 1024w, img/brisa-2-1280.avif 1280w, img/brisa-2-1600.avif 1600w" sizes="(max-width:900px) 170vw, 50vw" alt="Concreto curvo com textura de tábuas (foto de referência)" loading="lazy" decoding="async"><h3>Poucos materiais, usados como são.</h3><p>Concreto, madeira, pedra e cal, sem revestimentos que imitem outra coisa. Preferimos poucos materiais bem resolvidos a muitos acabamentos sobrepostos.</p></li>
+    <li><img src="img/aresta-1-1024.avif" srcset="img/aresta-1-640.avif 640w, img/aresta-1-800.avif 800w, img/aresta-1-1024.avif 1024w, img/aresta-1-1280.avif 1280w, img/aresta-1-1600.avif 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="Volume de concreto entre as árvores (foto de referência)" loading="lazy" decoding="async"><h3>Espaços que melhoram com o tempo.</h3><p>Detalhes que aceitam manutenção, plantas que crescem, superfícies que ganham pátina.</p></li>
   </ul>
 </section>
 
 <section class="cal" id="contato">
   <div class="ct">
     <div class="inv">
-      <img src="img/patina-1-1024.avif" srcset="img/patina-1-640.avif 640w, img/patina-1-1024.avif 1024w, img/patina-1-1600.avif 1600w" sizes="(max-width:900px) 220vw, 70vw" alt="Sala aberta para a grande janela (foto de referência)" loading="lazy" decoding="async">
+      <img src="img/patina-1-1024.avif" srcset="img/patina-1-640.avif 640w, img/patina-1-800.avif 800w, img/patina-1-1024.avif 1024w, img/patina-1-1280.avif 1280w, img/patina-1-1600.avif 1600w" sizes="(max-width:900px) 200vw, 90vw" alt="Sala aberta para a grande janela (foto de referência)" loading="lazy" decoding="async">
       <h2 class="h2">Tem um terreno, um imóvel ou uma ideia?</h2>
       <p>Conte um pouco sobre o que você imagina. Depois do envio, combinamos uma primeira conversa.</p>
       <p class="cred">Foto de referência no <a href="https://unsplash.com/photos/vIbxvHj9m9g" target="_blank" rel="noopener">Unsplash</a></p>
@@ -723,7 +727,7 @@ const PR=[
 const CATS=['Todos','Residencial','Interiores','Comercial','Cultural','Hospitalidade'];
 const byId=id=>PR.find(x=>x.id===id);
 const src=(pr,i,w=1024)=>`img/${pr.f}-${i+1}-${w}.avif`;
-const srcset=(pr,i)=>[640,1024,1600].map(w=>`${src(pr,i,w)} ${w}w`).join(', ');
+const srcset=(pr,i)=>[640,800,1024,1280,1600].map(w=>`${src(pr,i,w)} ${w}w`).join(', ');
 const img=(pr,i,o={})=>`<img ${o.s?`src="${src(pr,i,640)}"`:`src="${src(pr,i)}" srcset="${srcset(pr,i)}" sizes="${o.sizes||'100vw'}"`} alt="${o.alt===''?'':`${pr.n}: ${pr.g[i][0]} (foto de referência)`}"${o.eager?'':' loading="lazy"'} decoding="async">`;
 const credit=(pr,i)=>`<a href="https://unsplash.com/photos/${pr.g[i][1]}" target="_blank" rel="noopener">Foto de referência no Unsplash</a>`;
 
@@ -765,7 +769,7 @@ const flt=$('#flt');
 flt.innerHTML=CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c}<sup class="num">${c==='Todos'?PR.length:PR.filter(x=>x.c===c).length}</sup></button>`).join('');
 const drawGrid=()=>{
   const list=PR.filter(x=>cat==='Todos'||x.c===cat);
-  $('#grid').innerHTML=list.map((pr,i)=>{const [c,ar]=LAY[i%LAY.length];const big=c==='1/13'||c==='1/9';return `<button class="card" type="button" data-id="${pr.id}" aria-label="${pr.n}, ${pr.c}, ${pr.loc}" style="--c:${c};--ar:${ar};--n:${Math.max(4,pr.w.length)};view-transition-name:c-${pr.id}"><span class="pw"><span class="ph rv">${img(pr,0,{alt:'',sizes:big?'(max-width:760px) 140vw, 100vw':'(max-width:760px) 140vw, 55vw'})}</span><span class="cn disp" aria-hidden="true">${pr.w}</span></span><span class="cm"><span>${pr.n}<br>${pr.c}</span><span>${pr.loc}<br><span class="num">${pr.y}</span>, conceitual</span></span></button>`}).join('');
+  $('#grid').innerHTML=list.map((pr,i)=>{const [c,ar]=LAY[i%LAY.length];const big=c==='1/13'||c==='1/9';return `<button class="card" type="button" data-id="${pr.id}" aria-label="${pr.n}, ${pr.c}, ${pr.loc}" style="--c:${c};--ar:${ar};--n:${Math.max(4,pr.w.length)};view-transition-name:c-${pr.id}"><span class="pw"><span class="ph rv">${img(pr,0,{alt:'',sizes:`(max-width:760px) 105vw, ${big?(pr.f==='aresta'?'64vw':'95vw'):'60vw'}`})}</span><span class="cn disp" aria-hidden="true">${pr.w}</span></span><span class="cm"><span>${pr.n}<br>${pr.c}</span><span>${pr.loc}<br><span class="num">${pr.y}</span>, conceitual</span></span></button>`}).join('');
   watch($('#grid').querySelectorAll('.rv'));
 };
 drawGrid();
