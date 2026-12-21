@@ -3,13 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Soleira Arquitetura</title>
-<meta name="description" content="Soleira é um escritório fictício de arquitetura e interiores em São Paulo, criado para demonstração. Projetos conceituais de casas, interiores e espaços de trabalho, com galerias, ficha técnica e contato.">
-<meta name="claude:search" content="Site demonstrativo de um escritório fictício de arquitetura e design de interiores chamado Soleira. A página fica dentro de uma moldura escura, como uma janela; a abertura mostra uma casa dentro das letras do nome do projeto e depois a fotografia cheia, com uma faixa de dados. O visitante filtra o portfólio, abre galerias com ficha técnica e imagens ampliadas, vê serviços, as etapas do processo numa planta que se desenha, a equipe e um formulário de contato de demonstração. Fotos de referência do Unsplash.">
-<meta property="og:title" content="Soleira Arquitetura e Interiores">
-<meta property="og:description" content="Escritório fictício de arquitetura e interiores, com projetos conceituais.">
+<!-- config:inicio (gerado por tools/aplicar-config.js a partir de js/config.js) -->
+<title>Soleira Arquitetura e Interiores</title>
+<meta name="description" content="Soleira é um estúdio de arquitetura e interiores em São Paulo. Casas, interiores e espaços de trabalho, com galerias, ficha técnica e contato direto por WhatsApp.">
+<link rel="canonical" href="https://pedroathur29.github.io/arquitect/">
+<link rel="preload" as="image" href="img/talude-4-1024.avif" imagesrcset="img/talude-4-640.avif 640w, img/talude-4-800.avif 800w, img/talude-4-1024.avif 1024w, img/talude-4-1280.avif 1280w, img/talude-4-1600.avif 1600w" imagesizes="(max-width:900px) 155vw, 100vw" fetchpriority="high">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Soleira Arquitetura e Interiores">
+<meta property="og:title" content="Soleira Arquitetura e Interiores">
+<meta property="og:description" content="Soleira é um estúdio de arquitetura e interiores em São Paulo. Casas, interiores e espaços de trabalho, com galerias, ficha técnica e contato direto por WhatsApp.">
+<meta property="og:url" content="https://pedroathur29.github.io/arquitect/">
+<meta property="og:image" content="https://pedroathur29.github.io/arquitect/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Casas baixas na restinga sob um céu nublado">
+<meta name="twitter:card" content="summary_large_image">
+<!-- config:fim -->
 <meta name="theme-color" content="#1e1d1b">
+<script src="js/config.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
@@ -310,7 +322,7 @@ button:not(.card):not(.vao):active,.cta:active{scale:.96}
   .steps .nm,.steps .d{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .sheet{grid-template-columns:minmax(0,1fr);row-gap:18px}
   #plan{max-height:none;order:-1}
-  #plan text{font-size:22px}
+  #plan text{font-size:24px}
   #stx{min-height:250px}
 }
 
@@ -453,13 +465,30 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
 .cap a,.cred a{text-decoration:underline;text-underline-offset:3px}
+/* planta no celular: rótulos legíveis (cerca de 11px) e mais largura útil */
+@media(max-width:560px){.sheet{padding:12px}#plan text{font-size:29px}}
+
+/* ===== acessibilidade e WhatsApp ===== */
+.skip{position:fixed;left:12px;top:-64px;z-index:100;padding:10px 16px;border-radius:8px;background:var(--cal);color:var(--gr);font-weight:550;text-decoration:none}
+.skip:focus{top:12px}
+main:focus{outline:0}
+.wa{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:45;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border:1px solid var(--line-d);border-radius:999px;background:var(--gr);color:var(--cal);box-shadow:0 8px 24px rgba(0,0,0,.35);font-size:14px;font-weight:550;text-decoration:none;opacity:0;translate:0 12px;pointer-events:none;transition:opacity .5s,translate .6s var(--ease),background .25s,color .25s}
+.wa.on{opacity:1;translate:0 0;pointer-events:auto}
+.wa:hover{background:#3a3733;color:var(--luz)}
+.wa .ico,.wa-btn .ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.wa{padding:0;width:48px;justify-content:center}.wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.ct .btn.wa-btn{margin-top:22px;align-self:flex-start;background:transparent;border:1px solid rgba(240,241,236,.65);color:#f0f1ec;text-decoration:none}
+.ct .btn.wa-btn:hover{background:#f0f1ec;color:var(--gr)}
+.fb .aviso{display:block;margin-bottom:4px;color:var(--cal)}
+#ok a{display:inline-block;margin-top:8px;color:var(--gr);font-size:14px;text-underline-offset:4px}
 </style>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="frame" aria-hidden="true"></div>
 
 <header id="hd">
-  <a class="logo" href="#topo" aria-label="Soleira Arquitetura e Interiores, início"><b>SOLEIRA</b><span>arquitetura e interiores</span></a>
+  <a class="logo" href="#topo" id="logo"><b></b><span></span></a>
   <nav id="nav" aria-label="Seções">
     <a href="#estudio">Estúdio</a>
     <a href="#projetos">Projetos</a>
@@ -468,62 +497,59 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
     <a href="#equipe">Equipe</a>
     <a href="#contato">Contato</a>
   </nav>
-  <a class="cta" href="#contato">Iniciar um projeto</a>
-  <button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="cta" href="#contato" data-c="textos.botaoIniciar"></a>
+  <button id="mb" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu de navegação">Menu</button>
 </header>
 
-<main>
+<main id="conteudo" tabindex="-1">
 <section class="hero" id="topo" aria-label="Projeto em destaque">
   <div class="hstage">
-    <img src="img/talude-4-1024.avif" srcset="img/talude-4-640.avif 640w, img/talude-4-800.avif 800w, img/talude-4-1024.avif 1024w, img/talude-4-1280.avif 1280w, img/talude-4-1600.avif 1600w" sizes="(max-width:900px) 155vw, 100vw" alt="Casa Talude: casas entre a restinga e o céu nublado (foto de referência)" fetchpriority="high" decoding="async">
-    <div class="porta" aria-hidden="true"><span class="disp">Talude</span></div>
-    <p class="hw disp" id="hw" aria-hidden="true">Talude</p>
+    <div class="porta" aria-hidden="true"><span class="disp"></span></div>
+    <p class="hw disp" id="hw" aria-hidden="true"></p>
   </div>
   <div class="hbd">
-    <h1>Casas, interiores e espaços de trabalho desenhados a partir da luz, do lugar e de quem vai habitá-los.</h1>
-    <p class="hdt"><span>Casa Talude, Litoral norte, SP. Projeto conceitual.</span><a id="hgo" href="#casa-talude">Abrir o projeto</a><a class="mob" href="#contato">Iniciar um projeto</a></p>
+    <h1 data-c="estudio.slogan"></h1>
+    <p class="hdt"><span data-c="fotos.topo.legenda"></span><a id="hgo" href="#">Abrir o projeto</a><a class="mob" href="#contato" data-c="textos.botaoIniciar"></a></p>
   </div>
 </section>
 
 <section class="cal" id="estudio">
   <div class="est">
     <figure>
-      <div class="ph rv"><img src="img/norte-2-1024.avif" srcset="img/norte-2-640.avif 640w, img/norte-2-800.avif 800w, img/norte-2-1024.avif 1024w, img/norte-2-1280.avif 1280w, img/norte-2-1600.avif 1600w" sizes="(max-width:900px) 150vw, 90vw" alt="Estúdio Luz Norte: poltrona junto à janela (foto de referência)" loading="lazy" decoding="async"></div>
-      <figcaption class="cap">Estúdio Luz Norte, projeto conceitual. <a href="https://unsplash.com/photos/Kh4tedFdHz4" target="_blank" rel="noopener">Foto de referência no Unsplash</a></figcaption>
+      <div class="ph rv"></div>
+      <figcaption class="cap" id="cap-estudio"></figcaption>
     </figure>
     <div class="tx">
-      <h2 class="h2">Poucos projetos por vez, do terreno à última peça.</h2>
-      <p class="lead">A Soleira é um escritório de arquitetura e interiores que trabalha com poucos projetos por vez. Partimos do terreno, da orientação solar e da rotina de quem vai ocupar o espaço, e só depois chegamos à forma.</p>
+      <h2 class="h2" data-c="textos.estudioTitulo"></h2>
+      <p class="lead" data-c="textos.estudioLead"></p>
       <div class="side sub">
-        <p>Somos arquitetos, designers de interiores e desenhistas de mobiliário trabalhando no mesmo ateliê. Cada projeto é acompanhado do primeiro croqui à última peça posicionada, com a mesma equipe do início ao fim.</p>
-        <p>Escritório fictício, criado para demonstração.</p>
+        <p data-c="textos.estudioTexto"></p>
       </div>
     </div>
   </div>
   <div class="team" id="equipe">
     <div class="band">
-      <img src="img/cota-4-1024.avif" srcset="img/cota-4-640.avif 640w, img/cota-4-800.avif 800w, img/cota-4-1024.avif 1024w, img/cota-4-1280.avif 1280w, img/cota-4-1600.avif 1600w" sizes="(max-width:900px) 190vw, 100vw" alt="Sala de reunião voltada para a rua (foto de referência)" loading="lazy" decoding="async">
-      <p class="cap">Foto de referência no <a href="https://unsplash.com/photos/ov_ctAopIoI" target="_blank" rel="noopener">Unsplash</a></p>
-      <h2 class="h2">Quem desenha o projeto acompanha a obra.</h2>
+      <p class="cap" id="cap-equipe"></p>
+      <h2 class="h2" data-c="textos.equipeTitulo"></h2>
     </div>
     <ul id="tm"></ul>
-    <p class="fict">Um grupo pequeno, de propósito. Equipe fictícia.</p>
+    <p class="fict" data-c="textos.equipeNota"></p>
   </div>
 </section>
 
 <section class="sec dk pf" id="projetos">
   <div class="top">
-    <h2 class="disp">Projetos</h2>
-    <p class="sub">Filtre por tipologia e abra cada projeto para ver a galeria completa, a ficha técnica e as imagens ampliadas.</p>
+    <h2 class="disp" data-c="textos.projetosTitulo"></h2>
+    <p class="sub" data-c="textos.projetosSubtitulo"></p>
   </div>
   <div class="flt" id="flt" role="group" aria-label="Filtrar projetos por categoria"></div>
   <div id="grid"></div>
-  <p class="note">Todos os projetos são conceituais. As fotografias são imagens de referência de obras de terceiros, do banco Unsplash, e não mostram trabalhos do escritório.</p>
+  <p class="note" data-c="textos.projetosNota"></p>
 </section>
 
 <section class="sec cal" id="servicos">
   <div class="svg">
-    <h2 class="h2">Projetos completos ou só a etapa que você precisa.</h2>
+    <h2 class="h2" data-c="textos.servicosTitulo"></h2>
     <div class="wall" id="wall">
       <div id="svd" aria-live="polite"></div>
     </div>
@@ -533,8 +559,8 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
 
 <section class="sec dk pc" id="processo">
   <div class="hd">
-    <h2 class="h2">Cinco etapas, com entregas ao fim de cada uma.</h2>
-    <p class="sub">Toque em um número para ver o que acontece em cada etapa e o que entra no desenho. Durações ilustrativas para uma casa de médio porte.</p>
+    <h2 class="h2" data-c="processo.titulo"></h2>
+    <p class="sub" data-c="processo.subtitulo"></p>
   </div>
   <div class="proc" id="proc">
   <div class="steps" id="carimbo" role="group" aria-label="Etapas do projeto"></div>
@@ -555,7 +581,7 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
         <path d="M150 300C190 20 800 20 870 250"/>
         <circle cx="240" cy="120" r="14"/>
         <path d="M905 500V450M895 462L905 448L915 462"/>
-        <text x="900" y="528">N</text><text x="262" y="106">sol</text><text x="120" y="82">terreno</text>
+        <text x="905" y="528" text-anchor="middle">N</text><text x="262" y="106">sol</text><text x="120" y="82">terreno</text>
       </g>
       <g class="ly" data-from="2" data-only="2">
         <path class="ms" d="M250 170H560V370H250Z"/>
@@ -570,7 +596,7 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
         <path d="M320 167H430M320 173H430M777 290V350M783 290V350M290 370H470"/>
         <path d="M560 315A35 35 0 0 0 595 280M700 330A40 40 0 0 0 740 370"/>
         <path d="M250 440H560M250 370V440M560 430V440"/>
-        <text x="300" y="228">estar</text><text x="462" y="224">cozinha</text><text x="752" y="262" text-anchor="end">suíte</text><text x="772" y="392" text-anchor="end">quarto</text><text x="372" y="420">varanda</text>
+        <text x="300" y="228">estar</text><text x="495" y="224" text-anchor="middle">cozinha</text><text x="752" y="262" text-anchor="end">suíte</text><text x="772" y="392" text-anchor="end">quarto</text><text x="372" y="420">varanda</text>
       </g>
       <g class="ly" data-from="4">
         <path class="fn" d="M250 140H780M250 132V148M560 132V148M780 132V148"/>
@@ -590,32 +616,28 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
     </svg>
   </div>
   </div>
-  <p class="escala">Desenho ilustrativo de uma casa fictícia.</p>
+  <p class="escala" data-c="processo.nota"></p>
 </section>
 
 <section class="fil" id="filosofia" aria-labelledby="filh">
-  <div class="ph rv"><img src="img/brisa-3-1024.avif" srcset="img/brisa-3-640.avif 640w, img/brisa-3-800.avif 800w, img/brisa-3-1024.avif 1024w, img/brisa-3-1280.avif 1280w, img/brisa-3-1600.avif 1600w" sizes="(max-width:900px) 260vw, 130vw" alt="Pavilhão Brisa: claraboias da galeria principal (foto de referência)" loading="lazy" decoding="async"></div>
-  <p class="cap">Pavilhão Brisa, claraboias da galeria principal.<br><a href="https://unsplash.com/photos/Z6NZgwnhEG8" target="_blank" rel="noopener">Foto de referência no Unsplash</a></p>
-  <h2 id="filh">A soleira é o lugar entre o dentro e o fora. <span>É ali, entre a rua e a casa, entre a parede e a luz, que a arquitetura começa.</span></h2>
-  <ul class="pr">
-    <li><img src="img/norte-1-1024.avif" srcset="img/norte-1-640.avif 640w, img/norte-1-800.avif 800w, img/norte-1-1024.avif 1024w, img/norte-1-1280.avif 1280w, img/norte-1-1600.avif 1600w" sizes="(max-width:900px) 170vw, 70vw" alt="Estar com vista para o jardim (foto de referência)" loading="lazy" decoding="async"><h3>Primeiro a luz, depois a forma.</h3><p>Todo projeto começa por um estudo de insolação. Janelas, beirais e aberturas são posicionados antes de qualquer decisão estética.</p></li>
-    <li><img src="img/brisa-2-1024.avif" srcset="img/brisa-2-640.avif 640w, img/brisa-2-800.avif 800w, img/brisa-2-1024.avif 1024w, img/brisa-2-1280.avif 1280w, img/brisa-2-1600.avif 1600w" sizes="(max-width:900px) 170vw, 50vw" alt="Concreto curvo com textura de tábuas (foto de referência)" loading="lazy" decoding="async"><h3>Poucos materiais, usados como são.</h3><p>Concreto, madeira, pedra e cal, sem revestimentos que imitem outra coisa. Preferimos poucos materiais bem resolvidos a muitos acabamentos sobrepostos.</p></li>
-    <li><img src="img/aresta-1-1024.avif" srcset="img/aresta-1-640.avif 640w, img/aresta-1-800.avif 800w, img/aresta-1-1024.avif 1024w, img/aresta-1-1280.avif 1280w, img/aresta-1-1600.avif 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="Volume de concreto entre as árvores (foto de referência)" loading="lazy" decoding="async"><h3>Espaços que melhoram com o tempo.</h3><p>Detalhes que aceitam manutenção, plantas que crescem, superfícies que ganham pátina.</p></li>
-  </ul>
+  <div class="ph rv"></div>
+  <p class="cap" id="cap-filosofia"></p>
+  <h2 id="filh"></h2>
+  <ul class="pr" id="pr"></ul>
 </section>
 
 <section class="cal" id="contato">
   <div class="ct">
     <div class="inv">
-      <img src="img/patina-1-1024.avif" srcset="img/patina-1-640.avif 640w, img/patina-1-800.avif 800w, img/patina-1-1024.avif 1024w, img/patina-1-1280.avif 1280w, img/patina-1-1600.avif 1600w" sizes="(max-width:900px) 200vw, 90vw" alt="Sala aberta para a grande janela (foto de referência)" loading="lazy" decoding="async">
-      <h2 class="h2">Tem um terreno, um imóvel ou uma ideia?</h2>
-      <p>Conte um pouco sobre o que você imagina. Depois do envio, combinamos uma primeira conversa.</p>
-      <p class="cred">Foto de referência no <a href="https://unsplash.com/photos/vIbxvHj9m9g" target="_blank" rel="noopener">Unsplash</a></p>
+      <h2 class="h2" data-c="textos.contatoTitulo"></h2>
+      <p data-c="textos.contatoTexto"></p>
+      <a class="btn wa-btn" id="wa-ct" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 0 0-6.5 11.2L2.5 17.5l3.9-1A7.5 7.5 0 1 0 10 2.5Z"/><path d="M7.4 7.2c.3 2.6 2.6 4.9 5.2 5.4l1-1.2-1.8-.9-.8.6c-.9-.4-1.7-1.2-2.1-2.1l.6-.8-.9-1.8Z"/></svg><span>Falar pelo WhatsApp</span></a>
+      <p class="cred" id="cap-contato"></p>
     </div>
     <div class="win">
     <form id="fm" novalidate>
       <div class="f"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required><span class="err" id="e-nome"></span></div>
-      <div class="f"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
+      <div class="f"><label for="email">E-mail (opcional)</label><input id="email" name="email" type="email" autocomplete="email"><span class="err" id="e-email"></span></div>
       <fieldset class="f full" style="border:0;padding:0;margin:0"><legend class="lbl">Tipo de projeto</legend>
         <div class="rad">
           <label><input type="radio" name="tipo" id="t-res" value="Residencial" checked> Residencial</label>
@@ -632,9 +654,9 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
         </select>
       </div>
       <div class="f full"><label for="msg">Sobre o projeto</label><textarea id="msg" name="msg" placeholder="O que existe hoje, o que você gostaria que mudasse, prazos" required></textarea><span class="err" id="e-msg"></span></div>
-      <div class="f full"><button class="btn" type="submit" style="align-self:start">Enviar mensagem</button></div>
-      <p class="demo">Formulário demonstrativo: nenhuma informação é enviada ou armazenada.</p>
-      <div id="ok" role="status" aria-live="polite"><b>Mensagem registrada</b><p id="okm"></p></div>
+      <div class="f full"><button class="btn" type="submit" style="align-self:start">Enviar pelo WhatsApp</button></div>
+      <p class="demo" data-c="textos.privacidade"></p>
+      <div id="ok" role="status" aria-live="polite"><b>Mensagem pronta no WhatsApp</b><p id="okm"></p><a id="ok-wa" href="#" target="_blank" rel="noopener">Abrir o WhatsApp de novo</a></div>
     </form>
     </div>
   </div>
@@ -642,23 +664,16 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
 </main>
 
 <footer>
-  <div class="fc">
-    <div><h3>Ateliê</h3><p>Rua Exemplo, 410, Pinheiros</p><p>São Paulo, SP</p><p>Segunda a sexta, 9h às 18h</p></div>
-    <div><h3>Contato</h3><p>contato@soleira.arq</p><p class="num">+55 11 5555-0140</p><p>Imprensa: imprensa@soleira.arq</p></div>
-    <div><h3>Navegação</h3><a href="#estudio">Estúdio</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#processo">Processo</a><a href="#equipe">Equipe</a></div>
-    <div><h3>Acompanhe</h3><p>Instagram: @soleira.arq</p><p>Pinterest: soleiraarquitetura</p></div>
-  </div>
-  <div class="fb">
-    <span>© 2026 Soleira Arquitetura e Interiores</span>
-    <p>Escritório fictício com projetos conceituais. Endereço, contatos e perfis são ilustrativos. As fotografias mostram obras de terceiros e vêm do <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
-    <a href="#topo">Voltar ao topo</a>
-  </div>
-  <span class="fmark disp" aria-hidden="true">Soleira</span>
+  <div class="fc" id="fc"></div>
+  <div class="fb" id="fb"></div>
+  <span class="fmark disp" id="fmark" aria-hidden="true"></span>
 </footer>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 0 0-6.5 11.2L2.5 17.5l3.9-1A7.5 7.5 0 1 0 10 2.5Z"/><path d="M7.4 7.2c.3 2.6 2.6 4.9 5.2 5.4l1-1.2-1.8-.9-.8.6c-.9-.4-1.7-1.2-2.1-2.1l.6-.8-.9-1.8Z"/></svg><span>WhatsApp</span></a>
 
 <dialog id="pv" aria-labelledby="pvn">
   <div class="pvh"><span id="pvc"></span><h2 id="pvn"></h2><button class="x" id="pvx">Fechar <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button></div>
-  <div class="pvcov"><img id="pvi" src="img/talude-1-640.avif" loading="lazy" alt="" sizes="(max-width:760px) 230vw, 100vw"><span id="pvw" class="disp" aria-hidden="true"></span></div>
+  <div class="pvcov"><img id="pvi" src="img/talude-1-640.avif" loading="lazy" alt="Capa do projeto" sizes="(max-width:760px) 230vw, 100vw"><span id="pvw" class="disp" aria-hidden="true"></span></div>
   <div class="pvb">
     <p class="d" id="pvd"></p>
     <p class="d2" id="pvd2"></p>
@@ -675,315 +690,6 @@ dialog::backdrop{background:rgba(22,21,19,.6)}
   <div class="bar bot"><p id="lbc"></p><div class="arr"><button id="lbp" aria-label="Imagem anterior"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4L6.5 10l6 6"/></svg></button><span id="lbn" class="num"></span><button id="lbnx" aria-label="Próxima imagem"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button></div></div>
 </dialog>
 
-<script>
-{
-document.documentElement.classList.add('js');
-const $=s=>document.querySelector(s);
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* content: fotos de referência do Unsplash (licença Unsplash) */
-const PR=[
-{id:'casa-aresta',f:'aresta',w:'Aresta',n:'Casa Aresta',c:'Residencial',loc:'Serra da Mantiqueira, MG',y:'2025',a:'420 m²',
- d:'Uma casa de fim de semana em concreto aparente, implantada entre as árvores da encosta.',
- d2:'O estar é todo envidraçado e se abre para a mata; os quartos ficam em um volume fechado, iluminado por aberturas pontuais. Escadas de pedra acompanham o desnível do terreno sem cortes de terra.',
- m:'Concreto aparente, vidro, freijó',
- g:[['Volume de concreto entre as árvores','MOO8gDj6XFU'],['Estar com lareira e vista para a mata','WZqmoZrQ1vU'],['Escada de pedra no acesso','HU9CjnRWEMM'],['Fachada em concreto e madeira','F-slnkFvcag']]},
-{id:'apartamento-patina',f:'patina',w:'Pátina',n:'Apartamento Pátina',c:'Interiores',loc:'Higienópolis, São Paulo',y:'2024',a:'186 m²',
- d:'Reforma de um apartamento dos anos 1950 que devolve ao plano original a luz e a ventilação cruzada.',
- d2:'Paredes não estruturais foram removidas para unir sala, jantar e cozinha em um único ambiente voltado para as janelas. Uma paleta neutra e poucos móveis de madeira deixam a luz como protagonista.',
- m:'Piso de madeira, cal, carvalho',
- g:[['Sala aberta para a grande janela','vIbxvHj9m9g'],['Jantar e estar integrados','y8j0gmhtS-4'],['Cozinha com ilha voltada para o jardim','VgyN_CWXQVM'],['Canto de leitura','77JACslA8G0']]},
-{id:'pavilhao-brisa',f:'brisa',w:'Brisa',n:'Pavilhão Brisa',c:'Cultural',loc:'Recife, PE',y:'2025',a:'960 m²',
- d:'Um pavilhão de exposições em concreto, desenhado para filtrar o sol e deixar o vento passar.',
- d2:'Volumes maciços sombreiam a praça de acesso, e claraboias zenitais levam luz controlada às galerias. A ventilação natural dispensa ar-condicionado em boa parte do ano.',
- m:'Concreto aparente, concreto pré-moldado, vidro',
- g:[['Volumes de concreto contra o céu','XK0faa4_mCQ'],['Concreto curvo com textura de tábuas','knOOfAu9geA'],['Claraboias da galeria principal','Z6NZgwnhEG8'],['Sombras na fachada oeste','qCiM4yTEDUY']]},
-{id:'casa-talude',f:'talude',w:'Talude',n:'Casa Talude',c:'Residencial',loc:'Litoral norte, SP',y:'2026',a:'310 m²',
- d:'Uma casa à beira-mar encaixada no terreno, com a vegetação de restinga preservada.',
- d2:'Volumes baixos se acomodam ao relevo e deixam a vista livre para o mar. As varandas avançam sobre as rochas e funcionam como extensão das salas.',
- m:'Madeira, concreto, pedra local',
- g:[['Casa entre a restinga e o mar','QZcvymi2GUQ'],['Varanda sobre as rochas','FqXYIevdhV4'],['Implantação no alto da encosta','Fvl87ypHhig'],['Casas nas dunas ao entardecer','I65cBxLMfxg']]},
-{id:'loja-vertice',f:'vertice',w:'Vértice',n:'Loja Vértice',c:'Comercial',loc:'Jardins, São Paulo',y:'2024',a:'140 m²',
- d:'Loja-conceito para uma marca de objetos, tratada como uma pequena galeria.',
- d2:'Superfícies discretas e prateleiras contínuas em madeira conduzem o olhar para as peças. A iluminação é toda indireta, com fachos pontuais sobre os expositores.',
- m:'Microcimento, carvalho, aço',
- g:[['Sala de exposição com luz indireta','ho1PCkyOafE'],['Prateleiras contínuas em madeira','AobPxS0psf0'],['Expositores de objetos','q0CNR8R8oLg']]},
-{id:'refugio-mata',f:'mata',w:'Mata',n:'Refúgio Mata',c:'Hospitalidade',loc:'Chapada dos Veadeiros, GO',y:'2026',a:'1.280 m²',
- d:'Pousada de cabanas de madeira distribuídas entre as árvores, sem cortes no terreno.',
- d2:'Cada cabana tem uma única grande abertura voltada para a vegetação e um deck elevado. A área comum reúne restaurante e piscina em torno de um jardim nativo.',
- m:'Madeira certificada, pedra, vidro',
- g:[['Cabana com deck na floresta','kiv1ggvkgQk'],['Interior com lareira','bQTVoJHrkO0'],['Suíte em madeira clara','WWYF8Lts8Ho'],['Piscina da área comum','TVvfTUQiT54']]},
-{id:'estudio-luz-norte',f:'norte',w:'Luz Norte',n:'Estúdio Luz Norte',c:'Interiores',loc:'Curitiba, PR',y:'2025',a:'92 m²',
- d:'Ateliê e moradia para uma ilustradora, desenhado em torno da luz difusa.',
- d2:'Tons claros e marcenaria em madeira natural liberam a maior parede para a mesa de trabalho. A luz nunca entra direta: é rebatida por superfícies brancas.',
- m:'Freijó, cal, linho',
- g:[['Estar com vista para o jardim','BOYGjCdPx9o'],['Poltrona junto à janela','Kh4tedFdHz4'],['Detalhe da área de trabalho','BlIhVfXbi9s'],['Escada para o mezanino','tXxyqjaXvRs']]},
-{id:'edificio-cota-40',f:'cota',w:'Cota 40',n:'Edifício Cota 40',c:'Comercial',loc:'Belo Horizonte, MG',y:'2026',a:'6.400 m²',
- d:'Edifício de escritórios com fachada de lâminas verticais e térreo aberto para a cidade.',
- d2:'O térreo é uma galeria pública com café e passagem entre duas ruas. As lâminas verticais variam conforme a orientação, reduzindo a carga térmica sem fechar a vista.',
- m:'Concreto branco, alumínio, vidro de controle solar',
- g:[['Fachada em concreto com varandas','doEfe6C3F-A'],['Lâminas verticais da fachada norte','C274N2pBVUc'],['Pavimento livre com pé-direito duplo','0-ypHJxt1-w'],['Sala de reunião voltada para a rua','ov_ctAopIoI']]}
-];
-const CATS=['Todos','Residencial','Interiores','Comercial','Cultural','Hospitalidade'];
-const byId=id=>PR.find(x=>x.id===id);
-const src=(pr,i,w=1024)=>`img/${pr.f}-${i+1}-${w}.avif`;
-const srcset=(pr,i)=>[640,800,1024,1280,1600].map(w=>`${src(pr,i,w)} ${w}w`).join(', ');
-const img=(pr,i,o={})=>`<img ${o.s?`src="${src(pr,i,640)}"`:`src="${src(pr,i)}" srcset="${srcset(pr,i)}" sizes="${o.sizes||'100vw'}"`} alt="${o.alt===''?'':`${pr.n}: ${pr.g[i][0]} (foto de referência)`}"${o.eager?'':' loading="lazy"'} decoding="async">`;
-const credit=(pr,i)=>`<a href="https://unsplash.com/photos/${pr.g[i][1]}" target="_blank" rel="noopener">Foto de referência no Unsplash</a>`;
-
-/* fit a display word to the room it is given, measured at its widest setting */
-const fitWord=(el,maxW,maxH)=>{
-  const s=el.style;s.transition='none';s.fontSize='100px';const old=s.fontStretch;s.fontStretch='125%';
-  const w=el.scrollWidth||1;s.fontStretch=old;el.offsetWidth;s.transition='';
-  s.fontSize=Math.max(36,Math.min(maxW/w*100,maxH/.8))+'px';
-};
-
-/* ===== hero ===== */
-const hero=$('#topo'),hw=$('#hw'),stage=$('.hstage');
-const sizeHero=()=>fitWord(hw,stage.clientWidth*.9,stage.clientHeight*(innerWidth>900?.34:.3));
-hw.innerHTML=[...hw.textContent].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('');
-sizeHero();
-requestAnimationFrame(()=>requestAnimationFrame(()=>hero.classList.add('open')));
-document.fonts?.ready.then(sizeHero);
-
-/* ===== team ===== */
-const TM=[
-['Helena Moraes','Sócia fundadora, arquiteta','Conduz o desenho dos projetos residenciais e a pesquisa sobre construção com terra.'],
-['Rafael Ito','Sócio, arquiteto','Responsável pelos projetos comerciais e pela coordenação técnica do ateliê.'],
-['Clara Nunes','Design de interiores','Cuida de paletas, iluminação e curadoria de peças.'],
-['Bruno Castilho','Coordenação de obras','Acompanha cada obra semanalmente, do canteiro à entrega.'],
-['Marina Sá','Mobiliário','Desenha as peças sob medida e faz a ponte com os marceneiros.'],
-['Téo Albuquerque','Visualização e maquetes','Produz maquetes físicas de estudo e as imagens dos projetos.']
-];
-$('#tm').innerHTML=TM.map(([n,r,t])=>`<li><h3>${n}</h3><span class="meta">${r}</span><p>${t}</p></li>`).join('');
-
-/* ===== arrival: photos open, schedule bars draw ===== */
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.remove('pre');io.unobserve(en.target)}}),{rootMargin:'0px 0px -12% 0px'});
-const watch=els=>{if(reduce)return;els.forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.88){el.classList.add('pre');io.observe(el)}})};
-
-/* ===== portfolio ===== */
-/* editorial placement: column span and photo ratio, by position */
-const LAY=[['1/9','16/10'],['9/13','4/5'],['2/7','4/5'],['7/13','3/2'],['1/13','21/9'],['1/6','4/5'],['6/12','16/10'],['4/11','16/9']];
-let cat='Todos';
-const flt=$('#flt');
-flt.innerHTML=CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c}<sup class="num">${c==='Todos'?PR.length:PR.filter(x=>x.c===c).length}</sup></button>`).join('');
-const drawGrid=()=>{
-  const list=PR.filter(x=>cat==='Todos'||x.c===cat);
-  $('#grid').innerHTML=list.map((pr,i)=>{const [c,ar]=LAY[i%LAY.length];const big=c==='1/13'||c==='1/9';return `<button class="card" type="button" data-id="${pr.id}" aria-label="${pr.n}, ${pr.c}, ${pr.loc}" style="--c:${c};--ar:${ar};--n:${Math.max(4,pr.w.length)};view-transition-name:c-${pr.id}"><span class="pw"><span class="ph rv">${img(pr,0,{alt:'',sizes:`(max-width:760px) 105vw, ${big?(pr.f==='aresta'?'64vw':'95vw'):'60vw'}`})}</span><span class="cn disp" aria-hidden="true">${pr.w}</span></span><span class="cm"><span>${pr.n}<br>${pr.c}</span><span>${pr.loc}<br><span class="num">${pr.y}</span>, conceitual</span></span></button>`}).join('');
-  watch($('#grid').querySelectorAll('.rv'));
-};
-drawGrid();
-flt.addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b||b.dataset.c===cat)return;
-  cat=b.dataset.c;
-  flt.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cat));
-  if(document.startViewTransition&&!reduce)document.startViewTransition(drawGrid);else drawGrid();
-});
-$('#grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openFrom(c.dataset.id,c.querySelector('img'))});
-addEventListener('claude:export',e=>e.detail.setRows('#grid',PR.map(x=>({Projeto:x.n,Categoria:x.c,Local:x.loc,Ano:x.y,'Área':x.a,Materiais:x.m,Status:'Conceitual',Descrição:x.d+' '+x.d2}))));
-
-/* ===== services ===== */
-const SV=[
-['Arquitetura residencial','Casas novas e reformas completas, do estudo do terreno à entrega das chaves.',['Estudo de implantação e insolação','Projeto legal e executivo','Coordenação de projetos complementares'],['casa-aresta',3]],
-['Design de interiores','Apartamentos, casas e escritórios pensados a partir da rotina de quem usa.',['Layout e marcenaria','Paleta de materiais e cores','Iluminação e curadoria de peças'],['apartamento-patina',1]],
-['Arquitetura comercial','Lojas, restaurantes e espaços de trabalho que traduzem a identidade de uma marca.',['Conceito espacial','Projeto de vitrine e exposição','Manual de implantação para novas unidades'],['loja-vertice',0]],
-['Mobiliário sob medida','Peças únicas desenhadas para cada projeto e produzidas com marceneiros parceiros.',['Desenho e protótipo','Especificação de madeiras','Acompanhamento de produção'],['refugio-mata',2]],
-['Consultoria e viabilidade','Antes de comprar um terreno ou imóvel, um estudo rápido do que é possível construir.',['Estudo de massa','Análise de legislação','Estimativa de custo e prazo'],['edificio-cota-40',1]]
-];
-const wall=$('#wall'),svd=$('#svd');
-wall.insertAdjacentHTML('afterbegin',SV.map(([t,d,l,[id,i]],k)=>`<button class="vao" type="button" data-k="${k}" aria-pressed="false"><span class="op">${img(byId(id),i,{alt:'',sizes:'(max-width:900px) 110vw, 45vw'})}</span><span class="nm">${t}</span><span class="md">${d}${l.map(x=>`<span>${x}</span>`).join('')}</span></button>`).join(''));
-const vaos=[...wall.querySelectorAll('.vao')];
-let svk=-1;
-const setSv=k=>{
-  if(k===svk)return;svk=k;
-  vaos.forEach((b,j)=>b.setAttribute('aria-pressed',j===k));
-  const [t,d,l,[id,i]]=SV[k],pr=byId(id);
-  svd.innerHTML=`<h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  $('#svc').innerHTML=`${pr.n}: ${pr.g[i][0].toLowerCase()}. ${credit(pr,i)}`;
-};
-setSv(0);
-wall.addEventListener('click',e=>{const b=e.target.closest('.vao');if(b)setSv(+b.dataset.k)});
-wall.addEventListener('pointerover',e=>{const b=e.target.closest('.vao');if(b&&e.pointerType==='mouse')setSv(+b.dataset.k)});
-
-/* ===== process: schedule in weeks, scale 0 to 34; the plan gains a layer at each stage ===== */
-const ST=[['Escuta','2 semanas',0,2,'Visita ao lugar, conversas com a família ou a equipe, programa de necessidades e leitura do terreno ou do imóvel.'],
-['Estudo preliminar','4 semanas',2,4,'Partido arquitetônico, implantação, maquetes físicas de estudo e as primeiras imagens do projeto.'],
-['Anteprojeto','6 semanas',6,6,'Plantas, cortes e fachadas definidos, materiais escolhidos e primeira estimativa de custo da obra.'],
-['Projeto executivo','10 semanas',12,10,'Detalhamento completo, marcenaria, iluminação e projetos complementares compatibilizados.'],
-['Obra e curadoria','a partir da semana 22, conforme a obra',22,12,'Visitas semanais, aprovação de amostras, escolha de peças e entrega do espaço pronto para habitar.']];
-/* narrow screens frame the house more tightly */
-if(matchMedia('(max-width:900px)').matches)$('#plan').setAttribute('viewBox','140 100 750 420');
-const car=$('#carimbo'),stx=$('#stx'),proc=$('#proc'),nxst=$('#nxst'),play=$('#play'),lys=[...document.querySelectorAll('#plan .ly')];
-document.querySelectorAll('#plan .ly>:not(text)').forEach(e=>e.setAttribute('pathLength','1'));
-const NOVO=['terreno, curvas de nível, norte e sol','os volumes da casa','paredes, portas, janelas e ambientes','medidas, marcenaria e bancadas','móveis, deck e jardim'];
-car.innerHTML=ST.map(([t,d],k)=>`<button type="button" data-k="${k}" aria-pressed="false"><span class="n">${k+1}</span><span class="nm">${t}</span><span class="d">${k===4?'conforme a obra':d}</span></button>`).join('');
-let sk2=0,pt;
-const setSt=k=>{
-  sk2=k;const n=k+1;
-  car.querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-pressed',j===k);b.classList.toggle('done',j<k)});
-  const [t,d,,,x]=ST[k];
-  stx.innerHTML=`<h3>${t}</h3><b>${d}</b><p>${x}</p><p class="novo">Entra no desenho: ${NOVO[k]}</p>`;
-  lys.forEach(l=>{const from=+l.dataset.from,only=l.dataset.only,on=only?n===+only:n>=from;
-    l.classList.toggle('on',on);
-    l.classList.toggle('now',on&&from===n);
-    l.classList.toggle('faded',from===1&&n>2)});
-  nxst.innerHTML=k<4?'Próxima etapa':'Ver do começo';
-};
-const playing=o=>{
-  clearInterval(pt);proc.classList.toggle('play',o);stx.setAttribute('aria-live',o?'off':'polite');
-  play.textContent=o?'Pausar':'Assistir às etapas';
-  if(o)pt=setInterval(()=>{if(sk2<4){setSt(sk2+1);if(sk2===4)playing(false)}},5000);
-};
-car.addEventListener('click',e=>{const b=e.target.closest('button');if(b){playing(false);setSt(+b.dataset.k)}});
-nxst.addEventListener('click',()=>{playing(false);setSt(sk2<4?sk2+1:0)});
-play.addEventListener('click',()=>{if(proc.classList.contains('play'))return playing(false);if(sk2===4)setSt(0);playing(true)});
-setSt(0);playing(false);
-if(!reduce){
-  lys[0].classList.remove('on');
-  let started=false,held=false,seen=false;
-  const sync=()=>{
-    const vis=seen&&!document.hidden;
-    if(vis&&!started){started=true;setSt(sk2);if(sk2===0)playing(true)}
-    else if(vis&&held){held=false;playing(true)}
-    else if(!vis&&proc.classList.contains('play')){held=true;playing(false)}
-  };
-  new IntersectionObserver(([en])=>{seen=en.intersectionRatio>=.25;sync()},{threshold:[0,.25]}).observe(proc);
-  document.addEventListener('visibilitychange',sync);
-  proc.addEventListener('click',e=>{if(e.target.closest('button'))held=false});
-}else play.hidden=true;
-
-/* the doorway is the stem of the L */
-const porta=$('.porta');
-if(porta){
-  const sp=porta.firstElementChild,aim=()=>{const r=document.createRange();r.setStart(sp.firstChild,2);r.setEnd(sp.firstChild,3);
-    const c=r.getBoundingClientRect(),b=sp.getBoundingClientRect();if(b.width)sp.style.transformOrigin=`${(c.left-b.left+c.width*.2)/b.width*100}% 50%`};
-  aim();document.fonts.ready.then(aim);
-  porta.addEventListener('animationend',e=>{if(e.target===porta)porta.remove()});
-  if(reduce||scrollY>40)porta.remove();
-}
-if(!reduce){
-  const hero=$('#topo'),est=$('#estudio');let tick=0;
-  let done=false,H=hero.offsetHeight;
-  const passo=()=>{tick=0;
-    const past=scrollY>H+innerHeight;
-    if(past&&done)return;done=past;
-    const y=Math.min(Math.max(scrollY,0),H),p=(y/H).toFixed(3);
-    const q=Math.min(1,Math.max(0,(innerHeight-est.getBoundingClientRect().top)/(innerHeight*.85))).toFixed(3);
-    hero.style.setProperty('--y',y);hero.style.setProperty('--p',p);
-    est.style.setProperty('--p',p);est.style.setProperty('--q',q);
-  };
-  const req=()=>{if(!tick)tick=requestAnimationFrame(passo)};
-  addEventListener('scroll',req,{passive:true});addEventListener('resize',()=>{H=hero.offsetHeight;done=false;req()});passo();
-}
-
-/* ===== text: headings rise word by word out of their line; body copy just settles ===== */
-const split=(node,c)=>{[...node.childNodes].forEach(ch=>{
-  if(ch.nodeType===3){const f=document.createDocumentFragment();ch.textContent.split(/(\s+)/).forEach(t=>{
-    if(!t)return;if(/^\s+$/.test(t)){f.append(' ');return}
-    const w=document.createElement('span'),i=document.createElement('i');w.className='w';i.textContent=t;i.style.setProperty('--i',c.n++);w.append(i);f.append(w)});
-    ch.replaceWith(f)}
-  else if(ch.nodeType===1)split(ch,c)})};
-const ttls=document.querySelectorAll('main section h2');
-ttls.forEach(h=>{h.classList.add('ttl');split(h,{n:0})});
-const small=document.querySelectorAll('.est .lead,.est .side p,#tm li,.pf .top p,.pc .hd p,.pr li p,.team>.fict');
-small.forEach(e=>e.classList.add('sm'));
-watch(ttls);watch(small);
-watch(document.querySelectorAll('.est .rv,.fil .rv'));
-
-/* ===== nav: the light sits on the section you are in ===== */
-const links=[...document.querySelectorAll('#nav a')];
-const navIo=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=en.target.id;links.forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-40% 0px -55% 0px'});
-['topo','estudio','equipe','projetos','servicos','processo','filosofia','contato'].forEach(id=>navIo.observe(document.getElementById(id)));
-
-/* ===== project view ===== */
-const pv=$('#pv'),gal=$('#gal'),lb=$('#lb');
-let cur=null,gi=0;
-const upd=k=>{gi=k;$('#gc').textContent=`${k+1} de ${cur.g.length}`;$('#th').querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j===k))};
-const go=k=>{k=Math.max(0,Math.min(cur.g.length-1,k));gal.children[k].scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest',inline:'center'});upd(k)};
-const sizePv=()=>{fitWord($('#pvw'),innerWidth*.86,innerHeight*.2);fitWord($('#nxn'),innerWidth*.72,innerWidth<760?64:128)};
-function openP(id){
-  const pr=byId(id);if(!pr)return;cur=pr;
-  pv.classList.remove('op');
-  $('#pvc').textContent=`Projeto ${PR.indexOf(pr)+1} de ${PR.length}`;
-  $('#pvn').textContent=pr.n;
-  const pi=$('#pvi');pi.srcset=srcset(pr,0);pi.src=src(pr,0);pi.alt=`${pr.n}: ${pr.g[0][0]} (foto de referência)`;
-  $('#pvw').textContent=pr.w;
-  $('#pvd').textContent=pr.d;$('#pvd2').textContent=pr.d2;
-  $('#pvf').innerHTML=[['Tipologia',pr.c],['Local',pr.loc],['Área',`<span class="num">${pr.a}</span>`],['Ano',`<span class="num">${pr.y}</span>`],['Materiais',pr.m],['Status','Projeto conceitual'],['Imagens','Referências do Unsplash']].map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('');
-  gal.innerHTML=pr.g.map((g,i)=>`<figure><button type="button" data-i="${i}" aria-label="Ampliar: ${g[0]}">${img(pr,i,{eager:i<2,sizes:'(max-width:760px) 130vw, 1100px'})}</button><figcaption><span>${g[0]}</span>${credit(pr,i)}</figcaption></figure>`).join('');
-  $('#th').innerHTML=pr.g.map((g,i)=>`<button type="button" data-i="${i}" aria-label="${g[0]}">${img(pr,i,{s:1,alt:''})}</button>`).join('');
-  const nx=PR[(PR.indexOf(pr)+1)%PR.length];$('#nxn').textContent=nx.w;$('#nx').dataset.id=nx.id;$('#nx').setAttribute('aria-label','Próximo projeto: '+nx.n);
-  if(!pv.open)pv.showModal();
-  pv.scrollTop=0;gal.scrollLeft=0;upd(0);sizePv();
-  requestAnimationFrame(()=>requestAnimationFrame(()=>pv.classList.add('op')));
-  try{if(location.hash.slice(1)!==id)history.replaceState(null,'','#'+id)}catch(_){}
-}
-pv.addEventListener('close',()=>{try{if(byId(location.hash.slice(1)))history.replaceState(null,'',location.pathname+location.search)}catch(_){}});
-$('#pvx').addEventListener('click',()=>pv.close());
-function openFrom(id,shot){
-  if(!shot||!document.startViewTransition||reduce)return openP(id);
-  const cards=[...document.querySelectorAll('.card')],names=cards.map(c=>c.style.viewTransitionName),pi=$('#pvi');
-  cards.forEach(c=>c.style.viewTransitionName='none');
-  shot.style.viewTransitionName='vao';
-  const vt=document.startViewTransition(async()=>{
-    shot.style.viewTransitionName='';
-    pv.classList.add('morph');openP(id);
-    pi.style.viewTransitionName='vao';
-    await Promise.race([pi.decode().catch(()=>{}),new Promise(r=>setTimeout(r,400))]);
-  });
-  vt.finished.finally(()=>{pi.style.viewTransitionName='';cards.forEach((c,i)=>c.style.viewTransitionName=names[i]);pv.classList.remove('morph')});
-}
-$('#gp').addEventListener('click',()=>go(gi-1));
-$('#gn').addEventListener('click',()=>go(gi+1));
-$('#th').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
-$('#nx').addEventListener('click',e=>openP(e.currentTarget.dataset.id));
-let gs;
-gal.addEventListener('scroll',()=>{clearTimeout(gs);gs=setTimeout(()=>{const c=gal.scrollLeft+gal.clientWidth/2;let best=0,bd=1e9;[...gal.children].forEach((f,j)=>{const m=f.offsetLeft+f.offsetWidth/2,dd=Math.abs(m-c);if(dd<bd){bd=dd;best=j}});upd(best)},80)});
-gal.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openL(+b.dataset.i)});
-pv.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(gi+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(gi-1)}});
-
-/* lightbox */
-let li=0;
-const showL=k=>{li=(k+cur.g.length)%cur.g.length;$('#lbi').innerHTML=img(cur,li,{eager:1});$('#lbt').textContent=cur.n;$('#lbc').innerHTML=`${cur.g[li][0]}. ${credit(cur,li)}`;$('#lbn').textContent=`${li+1} de ${cur.g.length}`};
-function openL(k){showL(k);lb.showModal()}
-/* the next image enters from the side you are heading to */
-const turn=d=>{showL(li+d);if(!reduce)$('#lbi').animate([{opacity:0,translate:`${d*48}px 0`},{opacity:1,translate:'0 0'}],{duration:380,easing:'cubic-bezier(.16,1,.3,1)'})};
-lb.addEventListener('close',()=>go(li));
-$('#lbx').addEventListener('click',()=>lb.close());
-$('#lbp').addEventListener('click',()=>turn(-1));
-$('#lbnx').addEventListener('click',()=>turn(1));
-lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();turn(1)}if(e.key==='ArrowLeft'){e.preventDefault();turn(-1)}});
-$('#lbi').addEventListener('click',e=>{if(e.target===e.currentTarget)lb.close()});
-
-let rs;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(()=>{sizeHero();if(pv.open)sizePv()},120)});
-
-/* routing: #project-id opens its view */
-$('#hgo').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();openFrom(a.getAttribute('href').slice(1),document.querySelector('.hero img[fetchpriority]'))}});
-const route=()=>{const id=location.hash.slice(1);if(byId(id))openP(id)};
-addEventListener('hashchange',route);route();
-
-/* mobile menu */
-const nav=$('#nav'),mb=$('#mb');
-const menu=o=>{nav.classList.toggle('op',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Fechar':'Menu'};
-mb.addEventListener('click',()=>menu(!nav.classList.contains('op')));
-nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('op')){menu(false);mb.focus()}});
-
-/* form */
-const fm=$('#fm');
-const err=(id,m)=>{$('#e-'+id).textContent=m;return !m};
-fm.addEventListener('submit',e=>{
-  e.preventDefault();
-  const n=$('#nome').value.trim(),em=$('#email').value.trim(),ms=$('#msg').value.trim();
-  const ok=[err('nome',n?'':'Informe seu nome.'),err('email',/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)?'':'Informe um e-mail válido, como nome@dominio.com.'),err('msg',ms.length>9?'':'Conte um pouco mais sobre o projeto, em pelo menos uma frase.')].every(Boolean);
-  if(!ok){fm.querySelector('.err:not(:empty)')?.previousElementSibling?.focus();return}
-  const t=fm.querySelector('input[name=tipo]:checked').value;
-  $('#okm').textContent=`Obrigado, ${n.split(' ')[0]}. Seu pedido de projeto ${t.toLowerCase()} foi registrado nesta demonstração, mas nada foi enviado de fato.`;
-  $('#ok').classList.add('on');
-  fm.reset();
-});
-}
-</script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script src="js/app.js"></script>
 </body>
 </html>
