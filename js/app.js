@@ -73,12 +73,12 @@ function waUrl(txt){return `https://wa.me/55${String(WA.numero).replace(/\D/g,''
 const fitWord=(el,maxW,maxH)=>{
   const s=el.style;s.transition='none';s.fontSize='100px';const old=s.fontStretch;s.fontStretch='125%';
   const w=el.scrollWidth||1;s.fontStretch=old;el.offsetWidth;s.transition='';
-  s.fontSize=Math.max(36,Math.min(maxW/w*100,maxH/.8))+'px';
+  s.fontSize=Math.max(14,Math.min(maxW/w*100,maxH/.8))+'px';
 };
 
 /* ===== hero ===== */
 const hero=$('#topo'),hw=$('#hw'),stage=$('.hstage');
-const sizeHero=()=>fitWord(hw,stage.clientWidth*.9,stage.clientHeight*(innerWidth>900?.34:.3));
+const sizeHero=()=>fitWord(hw,(stage.clientWidth-hw.offsetLeft*2)*.98,stage.clientHeight*(innerWidth>900?.34:.3));
 hw.innerHTML=[...hw.textContent].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('');
 sizeHero();
 requestAnimationFrame(()=>requestAnimationFrame(()=>hero.classList.add('open')));
